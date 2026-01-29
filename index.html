@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Virtuall Atm Simulator</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <!-- LOGIN SCREEN -->
+      <div id="login-screen">
+        <h2>🏦 ATM Login</h2>
+        <input type="password" id="pin" placeholder="Enter PIN" />
+        <button onclick="login()">Login</button>
+        <p id="error" style="color: red; text-align: center"></p>
+      </div>
+
+      <!-- ATM DASHBOARD -->
+      <div id="atm-screen" class="hidden">
+        <h2>ATM Dashboard</h2>
+
+        <div class="balance">Balance: KES <span id="balance">0</span></div>
+
+        <input type="number" id="amount" placeholder="Enter amount" />
+
+        <button onclick="deposit()">Deposit</button>
+        <button onclick="withdraw()">Withdraw</button>
+        <button class="logout" onclick="logout()">Logout</button>
+
+        <h3>Transaction History</h3>
+        <ul id="history"></ul>
+      </div>
+    </div>
+    <script src="./script.js"></script>
+  </body>
+</html>
